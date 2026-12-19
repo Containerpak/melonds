@@ -4,7 +4,7 @@
   "name": "melonDS",
   "description": "Nintendo DS and DSi emulator.",
   "version": "1.1",
-  "image": "ghcr.io/containerpak/melonds@sha256:314851da19873ee2f3d8f49ca20b1db2847740ae0418a87fb83aabcd118d8b67",
+  "image": "ghcr.io/containerpak/melonds@sha256:fc663165d326505bb397628bd5c02243f501e65d4d081efb3e9abdecce883cac",
   "binaries": [
     "/usr/bin/melonds"
   ],
